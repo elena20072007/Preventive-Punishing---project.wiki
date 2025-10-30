@@ -3,9 +3,13 @@ Welcome to the Preventive-Punishing---project wiki!
 Preventive punishment refers to a form of state coercion that restricts a person’s rights, movement, reputation, and behaviour based on hypothetical future harm rather than proven wrongdoing.
 
 Under this mechanism:
+
 restraining orders may be imposed without any criminal charge or conviction
+
 measures operate outside ordinary civil and criminal procedures
+
 assessments rely on alleged risks of emotional harm or distress
+
 consequences mirror those associated with criminal sanctions
 In the United Kingdom, the most advanced example is the Domestic Abuse Protection Order (DAPO) established by the Domestic Abuse Act 2021.
 Currently piloted in three regions of England and Wales, DAPOs have the potential to affect up to 2.3 million people annually in England and Wales alone — a scale unprecedented in British legal history.

@@ -1,7 +1,7 @@
 
 # Welcome to the Preventive Punishment Project Wiki!
 
-*Preventive punishment* refers to a form of state coercion that restricts a person’s rights, movement, reputation, and behaviour based on hypothetical future harm rather than proven wrongdoing.
+*Preventive punishment* refers to a form of state intervention that restricts a person’s rights and movement, and imposes behavioural controls based on the assumption of hypothetical future harm rather than proven wrongdoing rather than proven wrongdoing.
 
 ---
 
@@ -9,9 +9,9 @@
 
 Preventive punishment:
 
-- May be imposed without any criminal charge or conviction  
+- Imposed without any criminal charge or conviction  
 - Operates outside ordinary civil and criminal procedures  
-- Relies on assessments of hypothetical emotional or psychological harm  
+- Relies on assessments of hypothetical emotional harm or distress  
 - Imposes consequences similar to criminal sanctions  
 - Can be applied preemptively, without evidence of past wrongdoing  
 

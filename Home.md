@@ -23,7 +23,7 @@ Preventive punishment:
 
 - Introduced under the **Domestic Abuse Act 2021**  
 - Currently piloted in **three regions of England and Wales**  
-- Potentially affects **up to 2.3 million people annually**  
+- Potentially affects **up to 2.3 million people annually in England and Wakes alone**  
 
 ### How It Differs from Traditional Law
 

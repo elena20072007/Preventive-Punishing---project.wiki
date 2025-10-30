@@ -14,7 +14,9 @@ risks that are hypothetical
 harm that may be unverifiable
 This Wiki provides a structured introduction to this emerging domain of state intervention and its implications for the future of justice in the UK.
 Scope of the Project
+
 This analysis explores:
+
 the legal evolution of preventive punishment in the UK (1996–2021)
 departures from due process and constitutional safeguards
 the structure, scope, and powers of DAPOs
@@ -23,6 +25,9 @@ proposals for reintegration into established legal frameworks
 or for clear institutional separation to restore legal certainty
 Next Sections
 ▶ Legal Evolution Timeline (1996–2021)
+
 ▶ DAPOs: The Structure of a Preventive Regime
+
 ▶ Due Process and Constitutional Risk
+
 ▶ Policy Options: Reintegration or Institutional Redesign

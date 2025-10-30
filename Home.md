@@ -1,6 +1,7 @@
 Welcome to the Preventive-Punishing---project wiki!
 
 Preventive punishment refers to a form of state coercion that restricts a person’s rights, movement, reputation, and behaviour based on hypothetical future harm rather than proven wrongdoing.
+
 Under this mechanism:
 restraining orders may be imposed without any criminal charge or conviction
 measures operate outside ordinary civil and criminal procedures
@@ -12,9 +13,9 @@ Unlike traditional law, which responds to past acts, preventive punishment targe
 conduct that is lawful
 risks that are hypothetical
 harm that may be unverifiable
+
 This Wiki provides a structured introduction to this emerging domain of state intervention and its implications for the future of justice in the UK.
 Scope of the Project
-
 This analysis explores:
 
 the legal evolution of preventive punishment in the UK (1996–2021)
